@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+venv-spark/
+__pycache__/
+*.pyc
+
+# Spark / Hadoop
+*.crc
+_SUCCESS
+
+# Dados locais
+data/
+
+aws/
+awscliv2.zip
